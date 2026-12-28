@@ -1,1 +1,5 @@
-degree_field_category,program_count,avg_lifetime_roi,avg_roi_completion_adj,avg_tuition
+degree_field_category,masters_age_35,bachelors_baseline_age_35,masters_age_45,bachelors_baseline_age_45
+Computer science and engineering,118180,78955,143459,85737
+Nursing,110231,71044,122111,79443
+Health excluding nursing,71714,56610,83986,61588
+MBA and other business-related,77979,77440,90997,84679
